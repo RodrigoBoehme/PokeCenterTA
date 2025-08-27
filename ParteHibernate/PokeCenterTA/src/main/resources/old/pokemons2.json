@@ -1,0 +1,1752 @@
+[
+  {
+    "nome": "Bulbasaur",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Ivysaur",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Venusaur",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Charmander",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 39
+  },
+  {
+    "nome": "Charmeleon",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 58
+  },
+  {
+    "nome": "Charizard",
+    "tipo1": "Fogo",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 78
+  },
+  {
+    "nome": "Squirtle",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 44
+  },
+  {
+    "nome": "Wartortle",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 59
+  },
+  {
+    "nome": "Blastoise",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 79
+  },
+  {
+    "nome": "Caterpie",
+    "tipo1": "Inseto",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Metapod",
+    "tipo1": "Inseto",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Butterfree",
+    "tipo1": "Inseto",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Weedle",
+    "tipo1": "Inseto",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Kakuna",
+    "tipo1": "Inseto",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Beedrill",
+    "tipo1": "Inseto",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Pidgey",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Pidgeotto",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 63
+  },
+  {
+    "nome": "Pidgeot",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 83
+  },
+  {
+    "nome": "Rattata",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Raticate",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Spearow",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Fearow",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Ekans",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Arbok",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Pikachu",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Raichu",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Sandshrew",
+    "tipo1": "Terra",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Sandslash",
+    "tipo1": "Terra",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 75
+  },
+  {
+    "nome": "Nidoran♀",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Nidorina",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Nidoqueen",
+    "tipo1": "Venenoso",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Nidoran♂",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 46
+  },
+  {
+    "nome": "Nidorino",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 61
+  },
+  {
+    "nome": "Nidoking",
+    "tipo1": "Venenoso",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 81
+  },
+  {
+    "nome": "Clefairy",
+    "tipo1": "Fada",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Clefable",
+    "tipo1": "Fada",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Vulpix",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 38
+  },
+  {
+    "nome": "Ninetales",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 73
+  },
+  {
+    "nome": "Jigglypuff",
+    "tipo1": "Normal",
+    "tipo2": "Fada",
+    "nivel": 5,
+    "hpMaximo": 115
+  },
+  {
+    "nome": "Wigglytuff",
+    "tipo1": "Normal",
+    "tipo2": "Fada",
+    "nivel": 5,
+    "hpMaximo": 140
+  },
+  {
+    "nome": "Zubat",
+    "tipo1": "Venenoso",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Golbat",
+    "tipo1": "Venenoso",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 75
+  },
+  {
+    "nome": "Oddish",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Gloom",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Vileplume",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 75
+  },
+  {
+    "nome": "Paras",
+    "tipo1": "Inseto",
+    "tipo2": "Grama",
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Parasect",
+    "tipo1": "Inseto",
+    "tipo2": "Grama",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Venonat",
+    "tipo1": "Inseto",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Venomoth",
+    "tipo1": "Inseto",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Diglett",
+    "tipo1": "Terra",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 10
+  },
+  {
+    "nome": "Dugtrio",
+    "tipo1": "Terra",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Meowth",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Persian",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Psyduck",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Golduck",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Mankey",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Primeape",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Growlithe",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Arcanine",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Poliwag",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Poliwhirl",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Poliwrath",
+    "tipo1": "Água",
+    "tipo2": "Lutador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Abra",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 25
+  },
+  {
+    "nome": "Kadabra",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Alakazam",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Machop",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Machoke",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Machamp",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Bellsprout",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Weepinbell",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Victreebel",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Tentacool",
+    "tipo1": "Água",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Tentacruel",
+    "tipo1": "Água",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Geodude",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Graveler",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Golem",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Ponyta",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Rapidash",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Slowpoke",
+    "tipo1": "Água",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Slowbro",
+    "tipo1": "Água",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Magnemite",
+    "tipo1": "Elétrico",
+    "tipo2": "Aço",
+    "nivel": 5,
+    "hpMaximo": 25
+  },
+  {
+    "nome": "Magneton",
+    "tipo1": "Elétrico",
+    "tipo2": "Aço",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Farfetch’d",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 52
+  },
+  {
+    "nome": "Doduo",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Dodrio",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Seel",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Dewgong",
+    "tipo1": "Água",
+    "tipo2": "Gelo",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Grimer",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Muk",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 105
+  },
+  {
+    "nome": "Shellder",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Cloyster",
+    "tipo1": "Água",
+    "tipo2": "Gelo",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Gastly",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Haunter",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Gengar",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Onix",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Drowzee",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Hypno",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 85
+  },
+  {
+    "nome": "Krabby",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Kingler",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Voltorb",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Electrode",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Exeggcute",
+    "tipo1": "Grama",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Exeggutor",
+    "tipo1": "Grama",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Cubone",
+    "tipo1": "Terra",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Marowak",
+    "tipo1": "Terra",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Hitmonlee",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Hitmonchan",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Lickitung",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Koffing",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Weezing",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Rhyhorn",
+    "tipo1": "Terra",
+    "tipo2": "Pedra",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Rhydon",
+    "tipo1": "Terra",
+    "tipo2": "Pedra",
+    "nivel": 5,
+    "hpMaximo": 105
+  },
+  {
+    "nome": "Chansey",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 250
+  },
+  {
+    "nome": "Tangela",
+    "tipo1": "Grama",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Kangaskhan",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 105
+  },
+  {
+    "nome": "Horsea",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Seadra",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Goldeen",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Seaking",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Staryu",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Starmie",
+    "tipo1": "Água",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Mr. Mime",
+    "tipo1": "Psíquico",
+    "tipo2": "Fada",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Scyther",
+    "tipo1": "Inseto",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Jynx",
+    "tipo1": "Gelo",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Electabuzz",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Magmar",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Pinsir",
+    "tipo1": "Inseto",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Tauros",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 75
+  },
+  {
+    "nome": "Magikarp",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 20
+  },
+  {
+    "nome": "Gyarados",
+    "tipo1": "Água",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Lapras",
+    "tipo1": "Água",
+    "tipo2": "Gelo",
+    "nivel": 5,
+    "hpMaximo": 130
+  },
+  {
+    "nome": "Ditto",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 48
+  },
+  {
+    "nome": "Eevee",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Vaporeon",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 130
+  },
+  {
+    "nome": "Jolteon",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Flareon",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Porygon",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Omanyte",
+    "tipo1": "Pedra",
+    "tipo2": "Água",
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Omastar",
+    "tipo1": "Pedra",
+    "tipo2": "Água",
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Kabuto",
+    "tipo1": "Pedra",
+    "tipo2": "Água",
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Kabutops",
+    "tipo1": "Pedra",
+    "tipo2": "Água",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Aerodactyl",
+    "tipo1": "Pedra",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Snorlax",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 160
+  },
+  {
+    "nome": "Articuno",
+    "tipo1": "Gelo",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Zapdos",
+    "tipo1": "Elétrico",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Moltres",
+    "tipo1": "Fogo",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Dratini",
+    "tipo1": "Dragão",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 41
+  },
+  {
+    "nome": "Dragonair",
+    "tipo1": "Dragão",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 61
+  },
+  {
+    "nome": "Dragonite",
+    "tipo1": "Dragão",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 91
+  },
+  {
+    "nome": "Mewtwo",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 106
+  },
+  {
+    "nome": "Mew",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 100
+  },
+  {
+    "nome": "Rattata (Alola)",
+    "tipo1": "Sombrio",
+    "tipo2": "Normal",
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Raticate (Alola)",
+    "tipo1": "Sombrio",
+    "tipo2": "Normal",
+    "nivel": 5,
+    "hpMaximo": 75
+  },
+  {
+    "nome": "Raichu (Alola)",
+    "tipo1": "Elétrico",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Sandshrew (Alola)",
+    "tipo1": "Gelo",
+    "tipo2": "Aço",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Sandslash (Alola)",
+    "tipo1": "Gelo",
+    "tipo2": "Aço",
+    "nivel": 5,
+    "hpMaximo": 75
+  },
+  {
+    "nome": "Vulpix (Alola)",
+    "tipo1": "Gelo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 38
+  },
+  {
+    "nome": "Ninetales (Alola)",
+    "tipo1": "Gelo",
+    "tipo2": "Fada",
+    "nivel": 5,
+    "hpMaximo": 73
+  },
+  {
+    "nome": "Meowth (Alola)",
+    "tipo1": "Sombrio",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Persian (Alola)",
+    "tipo1": "Sombrio",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Geodude (Alola)",
+    "tipo1": "Pedra",
+    "tipo2": "Elétrico",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Graveler (Alola)",
+    "tipo1": "Pedra",
+    "tipo2": "Elétrico",
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Golem (Alola)",
+    "tipo1": "Pedra",
+    "tipo2": "Elétrico",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Grimer (Alola)",
+    "tipo1": "Venenoso",
+    "tipo2": "Sombrio",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Muk (Alola)",
+    "tipo1": "Venenoso",
+    "tipo2": "Sombrio",
+    "nivel": 5,
+    "hpMaximo": 105
+  },
+  {
+    "nome": "Exeggutor (Alola)",
+    "tipo1": "Grama",
+    "tipo2": "Dragão",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Marowak (Alola)",
+    "tipo1": "Fogo",
+    "tipo2": "Fantasma",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Meowth (Galar)",
+    "tipo1": "Aço",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Ponyta (Galar)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Rapidash (Galar)",
+    "tipo1": "Psíquico",
+    "tipo2": "Fada",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Farfetch’d (Galar)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 52
+  },
+  {
+    "nome": "Weezing (Galar)",
+    "tipo1": "Venenoso",
+    "tipo2": "Fada",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Mr. Mime (Galar)",
+    "tipo1": "Gelo",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Articuno (Galar)",
+    "tipo1": "Psíquico",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Zapdos (Galar)",
+    "tipo1": "Lutador",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Moltres (Galar)",
+    "tipo1": "Sombrio",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Growlithe (Hisui)",
+    "tipo1": "Fogo",
+    "tipo2": "Pedra",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Arcanine (Hisui)",
+    "tipo1": "Fogo",
+    "tipo2": "Pedra",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Voltorb (Hisui)",
+    "tipo1": "Elétrico",
+    "tipo2": "Grama",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Electrode (Hisui)",
+    "tipo1": "Elétrico",
+    "tipo2": "Grama",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Qwilfish (Hisui)",
+    "tipo1": "Sombrio",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Sneasel (Hisui)",
+    "tipo1": "Lutador",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Charizard (Mega X)",
+    "tipo1": "Fogo",
+    "tipo2": "Dragão",
+    "nivel": 5,
+    "hpMaximo": 78
+  },
+  {
+    "nome": "Charizard (Mega Y)",
+    "tipo1": "Fogo",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 78
+  },
+  {
+    "nome": "Blastoise (Mega)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 79
+  },
+  {
+    "nome": "Beedrill (Mega)",
+    "tipo1": "Inseto",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Pidgeot (Mega)",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 83
+  },
+  {
+    "nome": "Alakazam (Mega)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Gengar (Mega)",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Kangaskhan (Mega)",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 105
+  },
+  {
+    "nome": "Pinsir (Mega)",
+    "tipo1": "Inseto",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Gyarados (Mega)",
+    "tipo1": "Água",
+    "tipo2": "Sombrio",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Aerodactyl (Mega)",
+    "tipo1": "Pedra",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Mewtwo (Mega X)",
+    "tipo1": "Psíquico",
+    "tipo2": "Lutador",
+    "nivel": 5,
+    "hpMaximo": 106
+  },
+  {
+    "nome": "Mewtwo (Mega Y)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 106
+  },
+  {
+    "nome": "Eevee (Gigantamax)",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Pikachu (Gigantamax)",
+    "tipo1": "Elétrico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Meowth (Gigantamax)",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Butterfree (Gigantamax)",
+    "tipo1": "Inseto",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Machamp (Gigantamax)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Gengar (Gigantamax)",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Kingler (Gigantamax)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Lapras (Gigantamax)",
+    "tipo1": "Água",
+    "tipo2": "Gelo",
+    "nivel": 5,
+    "hpMaximo": 130
+  },
+  {
+    "nome": "Snorlax (Gigantamax)",
+    "tipo1": "Normal",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 160
+  },
+  {
+    "nome": "Psyduck (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Golduck (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Mankey (Shiny)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Primeape (Shiny)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Growlithe (Shiny)",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Arcanine (Shiny)",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Poliwag (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Poliwhirl (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Poliwrath (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Lutador",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Abra (Shiny)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 25
+  },
+  {
+    "nome": "Kadabra (Shiny)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Alakazam (Shiny)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Machop (Shiny)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 70
+  },
+  {
+    "nome": "Machoke (Shiny)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Machamp (Shiny)",
+    "tipo1": "Lutador",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Bellsprout (Shiny)",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Weepinbell (Shiny)",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Victreebel (Shiny)",
+    "tipo1": "Grama",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Tentacool (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Tentacruel (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Geodude (Shiny)",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 40
+  },
+  {
+    "nome": "Graveler (Shiny)",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 55
+  },
+  {
+    "nome": "Golem (Shiny)",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Ponyta (Shiny)",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Rapidash (Shiny)",
+    "tipo1": "Fogo",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Slowpoke (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Slowbro (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Psíquico",
+    "nivel": 5,
+    "hpMaximo": 95
+  },
+  {
+    "nome": "Magnemite (Shiny)",
+    "tipo1": "Elétrico",
+    "tipo2": "Aço",
+    "nivel": 5,
+    "hpMaximo": 25
+  },
+  {
+    "nome": "Magneton (Shiny)",
+    "tipo1": "Elétrico",
+    "tipo2": "Aço",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Farfetch’d (Shiny)",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 52
+  },
+  {
+    "nome": "Doduo (Shiny)",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Dodrio (Shiny)",
+    "tipo1": "Normal",
+    "tipo2": "Voador",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Seel (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 65
+  },
+  {
+    "nome": "Dewgong (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Gelo",
+    "nivel": 5,
+    "hpMaximo": 90
+  },
+  {
+    "nome": "Grimer (Shiny)",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 80
+  },
+  {
+    "nome": "Muk (Shiny)",
+    "tipo1": "Venenoso",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 105
+  },
+  {
+    "nome": "Shellder (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Cloyster (Shiny)",
+    "tipo1": "Água",
+    "tipo2": "Gelo",
+    "nivel": 5,
+    "hpMaximo": 50
+  },
+  {
+    "nome": "Gastly (Shiny)",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Haunter (Shiny)",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 45
+  },
+  {
+    "nome": "Gengar (Shiny)",
+    "tipo1": "Fantasma",
+    "tipo2": "Venenoso",
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Onix (Shiny)",
+    "tipo1": "Pedra",
+    "tipo2": "Terra",
+    "nivel": 5,
+    "hpMaximo": 35
+  },
+  {
+    "nome": "Drowzee (Shiny)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 60
+  },
+  {
+    "nome": "Hypno (Shiny)",
+    "tipo1": "Psíquico",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 85
+  },
+  {
+    "nome": "Krabby (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 30
+  },
+  {
+    "nome": "Kingler (Shiny)",
+    "tipo1": "Água",
+    "tipo2": null,
+    "nivel": 5,
+    "hpMaximo": 55
+  }
+]
