@@ -1,0 +1,4 @@
+Rodrigo: As maiores dificuldades que tive foi raciocinar e consertar as operações massivas como cura em massa e alterar nivel em massa
+no qual eu não estava conseguindo fazer o codigo rodar e tive que testar diversas Querys até encontrar uma que funciona-se
+algo o qual eu desisti e mudei para buscar uma lista, alterar e dai envia-los ao BD, implementar o JsonReader também levou algum
+tempo, visto que não entendi como funcionava mas após dar uma pesquisada consegui implementa-lo sem muitos problemas.
